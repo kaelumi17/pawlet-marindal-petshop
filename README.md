@@ -110,8 +110,6 @@ Perintah build produksi:
 npm run build
 npm run preview
 
----
+```
 
-
-
-Dibuat untuk **Marindal Petshop** — Capstone Project `A26-CS061`.
+Didesain dan dibangun dengan sepenuh hati oleh Amanda Mahendra untuk **Marindal Petshop** — Capstone Project `A26-CS061`.
