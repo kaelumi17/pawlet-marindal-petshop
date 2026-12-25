@@ -2,10 +2,10 @@
   <img src="public/pawlet-clear-text-logo.png" alt="Pawlet" height="52" />
 </p>
 
-<h1 align="center">Pawlet — Aplikasi Kasir &amp; Pencatatan Penjualan Petshop</h1>
+<h1 align="center">Pawlet — Asisten Kasir Digital Marindal Petshop</h1>
 
 <p align="center">
-  Aplikasi web kasir, kontrol stok, dan pemantauan keuntungan otomatis yang dibangun untuk operasional harian <strong>Marindal Petshop</strong> (Capstone Project <code>A26-CS061</code>).
+  Sebuah aplikasi Front-end Point of Sale (POS) dibangun khusus untuk operasional harian <strong>Marindal Petshop,</strong> <br>bagian dari Capstone Project Asah 2026 <code>A26-CS061</code>.
 </p>
 
 <p align="center">
@@ -19,9 +19,13 @@
   <img src="public/pawlet-mockup.jpg" alt="Tampilan Dashboard Pawlet" width="100%" />
 </p>
 
-## Ini Aplikasi Apa?
+## Ringkasan Proyek
 
-**Pawlet** membantu toko hewan peliharaan mencatat transaksi kasir dan memantau keuangan toko dari satu tempat. Aplikasi ini dibuat untuk menggantikan pencatatan manual yang rawan selisih stok dan memakan waktu saat rekap bulanan.
+**Pawlet** adalah aplikasi khusus untuk usaha Marindal Petshop, sebuah usaha yang menjual kebutuhan hewan peliharaan di Medan Amplas, selama ini, karyawan dan pemilik usaha mencatat transaksi secara manual di buku dan menghitung penjualan, modal, serta keuntungan berulang kali memakai kalkulator. Akibatnya, pekerjaan menyita waktu, rawan salah hitung. Jika pada saat harga beli dari pemasok berubah, pemilik usaha kesulitan mencari rekap penjualan bulan sebelumnya dari tumpukan buku lama.
+
+Untuk membantu karyawan dan pemilik usaha, Tim A26-CS061 membangun Pawlet, sebuah aplikasi web pencatatan penjualan yang praktis digunakan. Fitur utamanya mencakup daftar produk dengan harga modal yang mudah diperbarui, riwayat transaksi digital, laporan performa penjualan bulanan bergrafik, asisten chat penjualan, serta kasir yang otomatis menghitung total penjualan, modal, dan keuntungan. Pawlet diharapkan mempercepat pencatatan harian, menekan salah hitung, dan mempermudah pemantauan usaha, meskipun penghematan waktu serta dampak bisnisnya belum diukur langsung pada operasional toko.
+
+.
 
 Setiap kali kasir menyimpan transaksi, Pawlet otomatis memotong stok barang serta menghitung **modal, total penjualan, dan keuntungan bersih**. Jika suatu hari harga modal barang berubah, catatan transaksi lama tetap aman karena harga modal disimpan sesuai kondisi saat transaksi terjadi.
 
@@ -105,10 +109,9 @@ Perintah build produksi:
 ```bash
 npm run build
 npm run preview
-```
-
-Konfigurasi SPA untuk hosting statis (Netlify / Cloudflare Pages) sudah tersedia di [`public/_redirects`](public/_redirects) dan [`public/_headers`](public/_headers).
 
 ---
+
+
 
 Dibuat untuk **Marindal Petshop** — Capstone Project `A26-CS061`.
