@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="public/pawlet-mockup.jpg" alt="Tampilan Dashboard Pawlet" width="100%" />
+  <img src="https://github.com/kaelumi17/pawlet-marindal-petshop/blob/main/Pawlet%20Thumbnail.webp" alt="Tampilan Dashboard Pawlet" width="100%" />
 </p>
 
 ## Ringkasan Proyek
