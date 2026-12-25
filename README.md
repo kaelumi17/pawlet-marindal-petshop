@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="public/pawlet-clear-text-logo.png" alt="Pawlet" height="52" />
-</p>
-
 <h1 align="center">Pawlet — Asisten Kasir Digital Marindal Petshop</h1>
 
 <p align="center">
